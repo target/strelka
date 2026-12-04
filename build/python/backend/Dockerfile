@@ -162,6 +162,7 @@ RUN chown 1001:1001 /var/lib/clamav
 ENV POETRY_HOME="/opt/poetry"
 ENV POETRY_VIRTUALENVS_IN_PROJECT=false
 ENV POETRY_NO_INTERACTION=1
+ENV PIP_BREAK_SYSTEM_PACKAGES=1
 
 # Ensure the poetry bin directory is added to the PATH
 ENV PATH="$POETRY_HOME/bin:$PATH"
