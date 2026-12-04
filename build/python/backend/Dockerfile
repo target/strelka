@@ -1,5 +1,5 @@
 # Base and setup configuration
-FROM ubuntu:22.04
+FROM ubuntu:24.04
 ARG DEBIAN_FRONTEND=noninteractive
 LABEL maintainer="Target Brands, Inc. TTS-CFC-OpenSource@target.com"
 
@@ -45,8 +45,8 @@ RUN apt-get -q update && \
     ncat
 
 # Install Zeek
-RUN echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_22.04/ /' | tee /etc/apt/sources.list.d/security:zeek.list && \
-    curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_22.04/Release.key | gpg --dearmor | tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
+RUN echo 'deb http://download.opensuse.org/repositories/security:/zeek/xUbuntu_24.04/ /' | tee /etc/apt/sources.list.d/security:zeek.list && \
+    curl -fsSL https://download.opensuse.org/repositories/security:zeek/xUbuntu_24.04/Release.key | gpg --dearmor | tee /etc/apt/trusted.gpg.d/security_zeek.gpg > /dev/null
 ENV PATH=$PATH:/opt/zeek/bin
 
 # Install runtime packages
@@ -162,6 +162,7 @@ RUN chown 1001:1001 /var/lib/clamav
 ENV POETRY_HOME="/opt/poetry"
 ENV POETRY_VIRTUALENVS_IN_PROJECT=false
 ENV POETRY_NO_INTERACTION=1
+ENV PIP_BREAK_SYSTEM_PACKAGES=1
 
 # Ensure the poetry bin directory is added to the PATH
 ENV PATH="$POETRY_HOME/bin:$PATH"
