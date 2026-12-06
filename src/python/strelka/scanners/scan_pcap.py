@@ -4,7 +4,6 @@ import re
 import shutil
 import subprocess
 import tempfile
-import time
 from collections import defaultdict
 from typing import Any, Dict, List, Optional, Set
 
