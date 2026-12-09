@@ -1,3 +1,4 @@
+import logging
 import json
 import os
 import re
@@ -378,6 +379,9 @@ class ScanPcap(strelka.Scanner):
 
         if result.returncode != 0:
             self.flags.append("suricata_process_error")
+            logging.warning(
+                f"suricata exited {result.returncode}: {result.stderr.strip()[-2000:]}"
+            )
 
     def _get_matching_alerts(self, log_file: str) -> List[Dict[str, Any]]:
         """Parse Suricata log file and extract alerts.
