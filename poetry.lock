@@ -2201,14 +2201,14 @@ files = [
 
 [[package]]
 name = "pyelftools"
-version = "0.29"
+version = "0.33"
 description = "Library for analyzing ELF files and DWARF debugging information"
 optional = false
-python-versions = "*"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "pyelftools-0.29-py2.py3-none-any.whl", hash = "sha256:519f38cf412f073b2d7393aa4682b0190fa901f7c3fa0bff2b82d537690c7fc1"},
-    {file = "pyelftools-0.29.tar.gz", hash = "sha256:ec761596aafa16e282a31de188737e5485552469ac63b60cfcccf22263fd24ff"},
+    {file = "pyelftools-0.33-py3-none-any.whl", hash = "sha256:f215ad5f47d3f1373a21496a6c9e0707c622840d0622f23ff7ce08678b020036"},
+    {file = "pyelftools-0.33.tar.gz", hash = "sha256:660d82dcbeb8e83d1702bd97f223f761625da06111c0cc988eac6b8ab0c1b61f"},
 ]
 
 [[package]]
@@ -3077,4 +3077,4 @@ type = ["pytest-mypy (>=1.0.1) ; platform_python_implementation != \"PyPy\""]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<3.13"
-content-hash = "b4c325df7c542d03962ff20e173c4d7d0d6f7e5271bc0dc8b3510f9caddcb03a"
+content-hash = "4357c9deaafaef64dda5299526737966907428534de93a05175961b5710bb7f4"
